@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "marker": {
+      "command": "python",
+      "args": ["-m", "marker_mcp"],
+      "env": {}
+    },
+    "mcp-vision": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "mcp-vision"],
+      "env": {}
+    }
+  }
+}

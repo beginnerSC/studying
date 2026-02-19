@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "studying"
+version = "0.1.0"
+description = ""
+authors = ["beginnerSC <25188222+beginnerSC@users.noreply.github.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+jupyter-book = "^1.0.4.post1"
+marker-pdf = "^1.10.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
