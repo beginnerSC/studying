@@ -1,0 +1,1152 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Journal of Empirical Finance",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          185.48095703125,
+          84.53076171875
+        ],
+        [
+          362.71240234375,
+          83.07958984375
+        ],
+        [
+          361.64794921875,
+          98.828125
+        ],
+        [
+          184.41650390625,
+          98.828125
+        ]
+      ]
+    },
+    {
+      "title": "Modeling and forecasting dynamic conditional correlations with\nopening, high, low, and closing prices",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          38.3203125,
+          162.89404296875
+        ],
+        [
+          414.072265625,
+          162.89404296875
+        ],
+        [
+          413.5762634277344,
+          195.05780029296875
+        ],
+        [
+          37.255859375,
+          195.05780029296875
+        ]
+      ]
+    },
+    {
+      "title": "A R T I C L E I N F O",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          36.98974609375,
+          263.3876953125
+        ],
+        [
+          133.618408203125,
+          261.9365234375
+        ],
+        [
+          133.618408203125,
+          273.2438659667969
+        ],
+        [
+          36.98974609375,
+          273.2438659667969
+        ]
+      ]
+    },
+    {
+      "title": "A B S T R A C T",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          194.52880859375,
+          262.662109375
+        ],
+        [
+          263.4686584472656,
+          262.662109375
+        ],
+        [
+          263.4686584472656,
+          273.21380615234375
+        ],
+        [
+          194.52880859375,
+          273.21380615234375
+        ]
+      ]
+    },
+    {
+      "title": "1. Introduction",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          38.3203125,
+          395.08154296875
+        ],
+        [
+          98.17500305175781,
+          395.08154296875
+        ],
+        [
+          98.17500305175781,
+          404.8606872558594
+        ],
+        [
+          37.255859375,
+          404.8606872558594
+        ]
+      ]
+    },
+    {
+      "title": "2. Theoretical background",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          38.3203125,
+          413.22119140625
+        ],
+        [
+          141.07012939453125,
+          413.22119140625
+        ],
+        [
+          141.07012939453125,
+          422.88348388671875
+        ],
+        [
+          37.255859375,
+          422.88348388671875
+        ]
+      ]
+    },
+    {
+      "title": "2.1. Popov correlation estimator",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          38.58642578125,
+          510.44970703124994
+        ],
+        [
+          148.75732421875,
+          510.44970703124994
+        ],
+        [
+          148.32290649414062,
+          520.2600860595703
+        ],
+        [
+          37.52197265625,
+          520.2600860595703
+        ]
+      ]
+    },
+    {
+      "title": "2.2. The DCC model",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          37.53443526170799,
+          269.9091826437941
+        ],
+        [
+          110.35123966942149,
+          268.82958984375
+        ],
+        [
+          110.35123966942149,
+          277.4066599394551
+        ],
+        [
+          36.7236328125,
+          277.4066599394551
+        ]
+      ]
+    },
+    {
+      "title": "2.3. The DCC-CARR model",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          37.53443526170799,
+          356.2626953125
+        ],
+        [
+          132.87190082644628,
+          356.2626953125
+        ],
+        [
+          132.87190082644628,
+          365.12714429868817
+        ],
+        [
+          36.98974609375,
+          365.12714429868817
+        ]
+      ]
+    },
+    {
+      "title": "2.4. The DCC-range-GARCH model",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          37.53443526170799,
+          233.1715438950555
+        ],
+        [
+          160.64738292011018,
+          232.55029296875
+        ],
+        [
+          160.64738292011018,
+          241.41876892028253
+        ],
+        [
+          36.7236328125,
+          241.98291015625
+        ]
+      ]
+    },
+    {
+      "title": "2.5. DCC-OHLC model",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          37.53443526170799,
+          52.482341069626635
+        ],
+        [
+          117.88818359375,
+          51.15380859375
+        ],
+        [
+          117.85812672176309,
+          59.979818365287585
+        ],
+        [
+          37.52197265625,
+          59.979818365287585
+        ]
+      ]
+    },
+    {
+      "title": "3. Analysis of exchange-traded funds and exchange rates",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          37.52197265625,
+          618.5418768920282
+        ],
+        [
+          258.23691460055096,
+          618.5418768920282
+        ],
+        [
+          258.23691460055096,
+          627.6318359375
+        ],
+        [
+          37.52197265625,
+          627.6318359375
+        ]
+      ]
+    },
+    {
+      "title": "3.1. In-sample comparison of models",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          38.05419921875,
+          308.3740234375
+        ],
+        [
+          163.84866333007812,
+          306.9228515625
+        ],
+        [
+          163.84866333007812,
+          317.34002685546875
+        ],
+        [
+          36.98974609375,
+          317.34002685546875
+        ]
+      ]
+    },
+    {
+      "title": "3.2. Out-of-sample forecasts",
+      "heading_level": null,
+      "page_id": 9,
+      "polygon": [
+        [
+          37.53443526170799,
+          466.91455078125
+        ],
+        [
+          135.12396694214877,
+          466.91455078125
+        ],
+        [
+          135.12396694214877,
+          476.0898082744702
+        ],
+        [
+          37.53443526170799,
+          476.0898082744702
+        ]
+      ]
+    },
+    {
+      "title": "3.3. Value-at-risk forecasts",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          37.53443526170799,
+          52.482341069626635
+        ],
+        [
+          130.927734375,
+          51.15380859375
+        ],
+        [
+          130.6198347107438,
+          59.979818365287585
+        ],
+        [
+          37.255859375,
+          60.58642578125
+        ]
+      ]
+    },
+    {
+      "title": "4. Conclusions",
+      "heading_level": null,
+      "page_id": 10,
+      "polygon": [
+        [
+          37.53443526170799,
+          617.7921291624622
+        ],
+        [
+          96.08815426997245,
+          616.38525390625
+        ],
+        [
+          96.08815426997245,
+          625.2896064581231
+        ],
+        [
+          37.53443526170799,
+          625.81787109375
+        ]
+      ]
+    },
+    {
+      "title": "CRediT authorship contribution statement",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          38.58642578125,
+          52.60498046875
+        ],
+        [
+          200.91552734375,
+          51.15380859375
+        ],
+        [
+          200.86178588867188,
+          61.23968505859375
+        ],
+        [
+          37.52197265625,
+          61.23968505859375
+        ]
+      ]
+    },
+    {
+      "title": "Acknowledgments",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          38.3203125,
+          114.27978515625
+        ],
+        [
+          108.57598876953125,
+          112.82861328125
+        ],
+        [
+          108.57598876953125,
+          123.543701171875
+        ],
+        [
+          37.255859375,
+          123.543701171875
+        ]
+      ]
+    },
+    {
+      "title": "References",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          36.7236328125,
+          187.9267578125
+        ],
+        [
+          80.17852783203125,
+          187.9267578125
+        ],
+        [
+          80.17852783203125,
+          196.2657470703125
+        ],
+        [
+          36.7236328125,
+          196.2657470703125
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          249
+        ],
+        [
+          "Line",
+          56
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Reference",
+          4
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "Picture",
+          2
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          350
+        ],
+        [
+          "Line",
+          60
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          140
+        ],
+        [
+          "Line",
+          67
+        ],
+        [
+          "Text",
+          12
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "PageHeader",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          133
+        ],
+        [
+          "Line",
+          66
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "Equation",
+          11
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          95
+        ],
+        [
+          "Line",
+          64
+        ],
+        [
+          "Equation",
+          12
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "Reference",
+          5
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          71
+        ],
+        [
+          "Line",
+          63
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "Equation",
+          7
+        ],
+        [
+          "Reference",
+          4
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          303
+        ],
+        [
+          "Line",
+          78
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "ListItem",
+          4
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ],
+        [
+          "Reference",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "TableCell",
+          428
+        ],
+        [
+          "Span",
+          402
+        ],
+        [
+          "Line",
+          98
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          384
+        ],
+        [
+          "TableCell",
+          95
+        ],
+        [
+          "Line",
+          92
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "Equation",
+          5
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          55
+        ],
+        [
+          "TableCell",
+          47
+        ],
+        [
+          "Span",
+          27
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Span",
+          53
+        ],
+        [
+          "Line",
+          52
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "Equation",
+          6
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Reference",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          370
+        ],
+        [
+          "TableCell",
+          291
+        ],
+        [
+          "Line",
+          86
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Reference",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          148
+        ],
+        [
+          "Line",
+          69
+        ],
+        [
+          "Reference",
+          46
+        ],
+        [
+          "Text",
+          14
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          72
+        ],
+        [
+          "Line",
+          36
+        ],
+        [
+          "Reference",
+          25
+        ],
+        [
+          "Text",
+          24
+        ],
+        [
+          "PageHeader",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\mgarch_dcc_ohlc"
+}
