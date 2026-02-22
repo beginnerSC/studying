@@ -7,13 +7,13 @@ I tried to run marker on GPU but my computer crashed twice. Maybe the hardware i
 How to convert a pdf to md: 
 
 ```cmd
-marker_single docs/reference/sparse_grid_spectrol_method.pdf --output_dir docs/md
+marker_single docs/reference/queue/sparse_grid_spectrol_method.pdf --output_dir docs/md
 ```
 
 Or, convert all pdfs in a folder to mds
 
 ```cmd
-marker docs/reference --output_dir docs/md
+marker docs/reference/queue --output_dir docs/md
 ```
 
 Also check out `PDF_CONVERTER_README.md` put together by AI. 
@@ -45,11 +45,8 @@ poetry run pip uninstall torch torchvision -y
 
 #### 3. Install PyTorch with CUDA 12.1 Support
 
-Somehow psutil will be lost after these steps. Manually pip install it back. 
-
 ```powershell
 poetry run pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
-poetry run pip install psutil
 ```
 
 #### 4. Verify GPU Setup
