@@ -2,7 +2,9 @@
 
 This project is for me to study academic papers in financial engineering, mostly on time series and numerical methods for now. The papers are in docs/references. I want to take notes later on, with the help from an AI agent.
 
-I tried to run marker on GPU but my computer crashed twice. Maybe the hardware is not enough. Running the CPU version for now but it is very slow: 14 page paper took an hour to convert. And, since the conversion is very slow, local mcp server is not feasible. I'm keeping the below notes on GPU-Enabled Environment Setup for future reference (when I have a better computer). 
+I have some papers converted from pdf to md files manually using marker so that AI agent can read it. 
+
+I tried to run marker on GPU but my computer crashed twice. Maybe the hardware is not enough. Running the CPU version for now but it is very slow: 14 page paper took an hour to convert. And, since the conversion is very slow, local mcp server calling marker is not feasible. I'm keeping the below notes on GPU-Enabled Environment Setup for future reference (when I have a better computer). 
 
 How to convert a pdf to md: 
 
